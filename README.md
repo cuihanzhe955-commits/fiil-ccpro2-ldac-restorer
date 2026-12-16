@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com"><img src="https://img.shields.io/badge/Release-v2.0-blue.svg?style=flat-square" alt="Release"></a>
+  <a href="https://github.com"><img src="https://img.shields.io/badge/Release-v2.1-blue.svg?style=flat-square" alt="Release"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Platform-Android%206.0~16-brightgreen.svg?style=flat-square" alt="Android"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Security-Cloud%20Cryptographic%20Authority-success.svg?style=flat-square" alt="Security"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Type-Hardware%20Level-orange.svg?style=flat-square" alt="Type"></a>
@@ -60,7 +60,7 @@
 ## 🚀 受灾者三步快速恢复指南 (Quick Start)
 
 ### 第 1 步：安装客户端并识别耳机
-1. 前往本仓库 [Releases 页面](../../releases) 下载 `FIIL_受灾者帮助器_ccpro2.apk` 并安装至手机；
+1. 前往本仓库 [Releases 页面](../../releases) 下载最新版 `FIIL_CCPro2_LDAC_Restorer_v2.1.apk` 并安装至手机；
 2. 打开 App，确认顶部卡片已自动锁定您的耳机（例如 `FIIL CC Pro2 · MAC: B0:F1:A3:A2:64:CE`）；
 3. 系统将自动生成属于您的唯一特征码（例如 `CC2-B0F1-A3A2-64CE`）。
 
@@ -71,11 +71,11 @@
 4. 云端服务节点将在数秒内自动回复您的专属 8 位授权码（如 `6659-6180`）。
 
 ### 第 3 步：一键验证并永久固化
-1. 从充电盒中取出耳机并戴入耳中，确认手机蓝牙已正常建立音频连接（App 顶部变绿显示通信就绪）；
-2. 将收到的 8 位授权码填入 App 授权框中；
+1. **彻底关闭官方 `fiil+` App 后台**（防止抢占蓝牙通信通道），将**左右两只耳机都从充电盒中取出并戴入耳中**，确认手机蓝牙已正常建立音频连接（App 顶部变绿显示通信就绪）；
+2. 待 App 自动完成双耳状态读取后，将收到的 8 位授权码填入 App 授权框中；
 3. 点击底部绿色大胶囊按钮 **`⚡ 一键验证并永久恢复 LDAC`**；
-4. **耐心等待 3~5 秒**：App 将自动与耳机建立安全信道，并通过云端节点完成底层硬件级授权固化写入；
-5. **重连耳机生效（核心关键）**：提示“恢复成功”后，请**将耳机放回充电盒合盖 5 秒后重新戴上**（或在手机设置中关闭再打开蓝牙）。耳机重新握手建立音频连接后，即可永久畅享 Sony LDAC (990kbps) 旗舰音质！
+4. **耐心等待 3~5 秒**：App 将通过全链路 HTTPS 与云端安全节点完成鉴权与底层硬件级固化写入；
+5. **重连耳机生效（核心关键）**：提示“恢复成功”后，请**将耳机放回充电盒合盖等待 5~10 秒后重新戴上**（或在手机设置中关闭再打开蓝牙）。耳机重新握手建立音频连接后，即可永久畅享 Sony LDAC (990kbps) 旗舰音质！
 
 ---
 
