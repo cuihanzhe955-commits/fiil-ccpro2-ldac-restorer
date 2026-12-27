@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com"><img src="https://img.shields.io/badge/Release-v2.3-blue.svg?style=flat-square" alt="Release"></a>
+  <a href="https://github.com"><img src="https://img.shields.io/badge/Release-v2.4-blue.svg?style=flat-square" alt="Release"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Platform-Android%206.0~16-brightgreen.svg?style=flat-square" alt="Android"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Security-Cloud%20Cryptographic%20Authority-success.svg?style=flat-square" alt="Security"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Type-Hardware%20Level-orange.svg?style=flat-square" alt="Type"></a>
@@ -60,7 +60,7 @@
 ## 🚀 受灾者三步快速恢复指南 (Quick Start)
 
 ### 第 1 步：安装客户端并识别耳机
-1. 前往本仓库 [Releases 页面](../../releases) 下载最新版 `FIIL_CCPro2_LDAC_Restorer_v2.3.apk` 并安装至手机；
+1. 前往本仓库 [Releases 页面](../../releases) 下载最新版 `FIIL_CCPro2_LDAC_Restorer_v2.4.apk` 并安装至手机；
 2. 打开 App，确认顶部卡片已自动锁定您的耳机（例如 `FIIL CC Pro2 · MAC: B0:F1:A3:A2:64:CE`）；
 3. 系统将自动生成属于您的唯一特征码（例如 `CC2-B0F1-A3A2-64CE`）。
 
@@ -84,7 +84,8 @@
 为防止黑灰产商贩盗用本项目成果二次倒卖获利，保护受灾用户的合法权益，本项目实施了严格的安全保护：
 1. **商业级代码保护与深度混淆**：客户端移除了所有调试符号与源文件信息，对业务逻辑进行了深度混淆，大幅拉高静态分析与逆向成本；
 2. **防篡改与完整性自校验**：内置证书签名指纹与结构自校验机制，防止第三方二次篡改重打包；
-3. **算法物理隔离**：核心授权算法与签名凭据 100% 托管于云端服务器，客户端不含任何离线生成逻辑，彻底阻断了制作收费外挂软件的技术路径。
+3. **算法物理隔离**：核心授权算法与签名凭据 100% 托管于云端服务器，客户端不含任何离线生成逻辑，彻底阻断了制作收费外挂软件的技术路径；
+4. **隐私最小化与匿名诊断**：自 `v2.4` 起，App 仅在完成蓝牙诊断或恢复操作后异步上报脱敏后的连接状态、手机型号/系统版本及错误码摘要，用于快速定位兼容性异常；全程不采集个人隐私、不上传授权码或设备底层敏感凭据，网络异常时自动静默跳过且不影响正常使用。
 
 ---
 
