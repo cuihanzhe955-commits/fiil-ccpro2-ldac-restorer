@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com"><img src="https://img.shields.io/badge/Release-v2.2-blue.svg?style=flat-square" alt="Release"></a>
+  <a href="https://github.com"><img src="https://img.shields.io/badge/Release-v2.3-blue.svg?style=flat-square" alt="Release"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Platform-Android%206.0~16-brightgreen.svg?style=flat-square" alt="Android"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Security-Cloud%20Cryptographic%20Authority-success.svg?style=flat-square" alt="Security"></a>
   <a href="https://github.com"><img src="https://img.shields.io/badge/Type-Hardware%20Level-orange.svg?style=flat-square" alt="Type"></a>
@@ -60,7 +60,7 @@
 ## 🚀 受灾者三步快速恢复指南 (Quick Start)
 
 ### 第 1 步：安装客户端并识别耳机
-1. 前往本仓库 [Releases 页面](../../releases) 下载最新版 `FIIL_CCPro2_LDAC_Restorer_v2.2.apk` 并安装至手机；
+1. 前往本仓库 [Releases 页面](../../releases) 下载最新版 `FIIL_CCPro2_LDAC_Restorer_v2.3.apk` 并安装至手机；
 2. 打开 App，确认顶部卡片已自动锁定您的耳机（例如 `FIIL CC Pro2 · MAC: B0:F1:A3:A2:64:CE`）；
 3. 系统将自动生成属于您的唯一特征码（例如 `CC2-B0F1-A3A2-64CE`）。
 
